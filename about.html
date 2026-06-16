@@ -1,0 +1,1284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Upsworth</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      
+        .gradient-text{
+            background:linear-gradient(135deg,#004E64,#00A5CF);
+            -webkit-background-clip:text;
+            -webkit-text-fill-color:transparent;
+        }
+
+        .blur-circle{
+            position:absolute;
+            border-radius:9999px;
+            filter:blur(120px);
+            opacity:.15;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-slate-900">
+
+<!-- Header --> 
+<header id="header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-white">
+        <div class="mx-auto max-w-[1440px]">
+            <nav aria-label="Global" class="flex items-center justify-between p-6 lg:px-8">
+                <div class="flex lg:flex-1">
+                    <a href="#" class="-m-1.5 p-1.5">
+                        <span class="sr-only">Upsworth</span>
+                        <img src="assets/images/Upsworthlogo.webp" alt="" class="h-8 w-auto" />
+                    </a>
+                </div>
+                <div class="flex lg:hidden">
+                    <button type="button" command="show-modal" commandfor="mobile-menu"
+                        class="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-200">
+                        <span class="sr-only">Open main menu</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon"
+                            aria-hidden="true" class="size-6">
+                            <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="hidden lg:flex lg:gap-x-12">
+                    <div class="group relative">
+                        <a href="#" class="flex items-center gap-2 text-black  text-base font-w">
+                            Services
+
+                            <svg class="h-4 w-4 transition-transform duration-300 group-hover:rotate-180" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </a>
+
+                        <!-- Mega Menu -->
+
+                        <div
+                            class="invisible absolute ml-44 left-1/2 top-full z-50 mt-8 w-[1440px] -translate-x-1/2 translate-y-6 rounded-md border border-gray-100 bg-white p-10 opacity-0 shadow-[0_20px_60px_rgba(0,0,0,0.08)] transition-all duration-500 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">
+
+                            <div class="grid grid-cols-3 gap-10">
+
+                                <!-- Column 1 -->
+
+                                <div>
+
+                                    <h3 class="mb-8  font-bold text-[#004e64] text-base">
+                                        <a href="#"> Sales & Marketing</a>
+                                    </h3>
+
+                                    <div class="space-y-6">
+
+                                        <a href="#" class="block font-medium hover:text-[#004e64] text-base">
+                                            Brand strategy and identity
+                                        </a>
+
+                                        <a href="#" class="block  font-medium hover:text-[#004e64] text-base">
+                                            Performance marketing (PPC and paid media)
+                                        </a>
+
+                                        <a href="#" class="block  font-medium hover:text-[#004e64] text-base">
+                                            SEO, GEO and Content Marketing
+                                        </a>
+
+                                        <a href="#" class="block  font-medium hover:text-[#004e64] text-base">
+                                            Social media marketing and influencer growth
+                                        </a>
+                                        <a href="#" class="block  font-medium hover:text-[#004e64] text-base">
+                                            Email marketing and automation (AI)
+                                        </a>
+                                        <a href="#" class="block  font-medium hover:text-[#004e64] text-base">
+                                            Data analysis and conversion optimization
+                                        </a>
+
+                                    </div>
+
+                                </div>
+
+                                <!-- Column 2 -->
+
+                                <div class="border-l border-r border-gray-200 px-10">
+
+                                    <h3 class="mb-8  font-bold text-[#004e64] text-base">
+                                        <a href="#">Web and app development</a>
+                                    </h3>
+
+                                    <div class="space-y-6">
+
+                                        <a href="#" class="block  font-medium hover:text-[#004e64] text-base">
+                                            Website design and development
+                                        </a>
+
+                                        <a href="#" class="block font-medium hover:text-[#004e64] text-base">
+                                            Web applications and SaaS platforms
+                                        </a>
+
+                                        <a href="#" class="block  font-medium hover:text-[#004e64] text-base">
+                                            Mobile app development
+                                        </a>
+
+                                        <a href="#" class="block  font-medium hover:text-[#004e64] text-base">
+                                            UI/UX design and prototyping
+                                        </a>
+
+                                        <a href="#" class="block  font-medium hover:text-[#004e64] text-base">
+                                            ERP and AI-powered integrations
+                                        </a>
+                                        <a href="#" class="block  font-medium hover:text-[#004e64] text-base">
+                                            SAP ERP and HCM implementation services
+                                        </a>
+                                    </div>
+
+                                </div>
+
+                                <!-- Column 3 -->
+
+                                <div>
+
+                                    <h3 class="mb-8 font-bold text-[#004e64] text-base">
+                                        <a href="#"> E-commerce Solutions</a>
+                                    </h3>
+
+                                    <div class="space-y-6">
+
+                                        <a href="#" class="block font-medium hover:text-[#004e64] text-base">
+                                            Development of an e-commerce Website
+                                        </a>
+
+                                        <a href="#" class="block  font-medium hover:text-[#004e64] text-base">
+                                            Management of e-commerce marketplaces
+                                        </a>
+
+                                        <a href="#" class="block  font-medium hover:text-[#004e64] text-base">
+                                            Product listing and optimization
+                                        </a>
+
+                                        <a href="#" class="block font-medium hover:text-[#004e64] text-base">
+                                            E-commerce advertising and promotions
+                                        </a>
+
+                                        <a href="#" class="block font-medium hover:text-[#004e64] text-base">
+                                            AI-powered tools for conversion and customer retention
+                                        </a>
+
+                                        <a href="#" class="block font-medium hover:text-[#004e64] text-base">
+
+                                            Loyalty, subscription and analytics systems
+                                        </a>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                    <a href="#"
+                        class="var(--font-primary) font-medium text-black hover:text-[#004e64] transition-colors text-base">Clients</a>
+                    <a href="#"
+                        class="var(--font-secondary) font-medium text-black hover:text-[#004e64] transition-colors text-base">About
+                        us</a>
+                    <a href="#"
+                        class="var(--font-secondary) font-medium text-black hover:text-[#004e64] transition-colors text-base">Portfolio</a>
+                    <a href="#"
+                        class="var(--font-secondary) font-medium text-black hover:text-[#004e64] transition-colors text-base">Ecommerce</a>
+                </div>
+                <div class="hidden lg:flex lg:flex-1 lg:justify-end">
+                    <a href="#contact"
+                        class="group relative overflow-hidden rounded-full bg-black px-8 py-3 text-sm uppercase tracking-wider text-white transition-all duration-500 hover:px-10">
+                        <span class="relative z-10 flex items-center gap-2">
+                            Contact Us
+
+                            <svg class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 5l7 7-7 7" />
+                            </svg>
+                        </span>
+                        <span
+                            class="absolute inset-0 -translate-x-full bg-gradient-to-r from-#004e64-500 to-red-500 transition-transform duration-500 group-hover:translate-x-0"></span>
+                    </a>
+                </div>
+
+            </nav>
+            <el-dialog>
+                <dialog id="mobile-menu" class="backdrop:bg-transparent lg:hidden">
+                    <div tabindex="0" class="fixed inset-0 focus:outline-none">
+                        <el-dialog-panel
+                            class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-gray-900 p-6 sm:max-w-sm sm:ring-1 sm:ring-gray-100/10">
+                            <div class="flex items-center justify-between">
+                                <a href="#" class="-m-1.5 p-1.5">
+                                    <span class="sr-only">Your Company</span>
+                                    <img src="assets/images/Upsworthlogo.webp" alt="" class="h-8 w-auto" />
+                                </a>
+                                <button type="button" command="close" commandfor="mobile-menu"
+                                    class="-m-2.5 rounded-md p-2.5 text-gray-200">
+                                    <span class="sr-only">Close menu</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                        data-slot="icon" aria-hidden="true" class="size-6">
+                                        <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="mt-6 flow-root">
+                                <div class="-my-6 divide-y divide-white/10">
+                                    <div class="space-y-2 py-6">
+                                        <!-- Services -->
+                                        <!-- Services -->
+                                        <div class="space-y-2">
+
+                                            <!-- Services -->
+                                            <button onclick="toggleServices()"
+                                                class="flex w-full items-center justify-between rounded-md py-3 text-left font-medium text-white">
+                                                <span>Services</span>
+
+                                                <svg id="servicesArrow"
+                                                    class="h-5 w-5 transition-transform duration-300" fill="none"
+                                                    stroke="currentColor" viewBox="0 0 24 24">
+                                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                                        stroke-width="2" d="M19 9l-7 7-7-7" />
+                                                </svg>
+                                            </button>
+
+                                            <!-- Submenu -->
+                                            <div id="servicesMenu" class="hidden space-y-4 pt-2">
+
+                                                <!-- Sales & Marketing -->
+
+                                                <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+
+                                                    <h4 class="mb-4 font-semibold text-[#00A5CF]">
+                                                        Sales & Marketing
+                                                    </h4>
+
+                                                    <div class="space-y-3 text-sm text-gray-300">
+
+                                                        <a href="#" class="block">Brand Strategy & Identity</a>
+                                                        <a href="#" class="block">Performance Marketing</a>
+                                                        <a href="#" class="block">SEO, GEO & Content Marketing</a>
+                                                        <a href="#" class="block">Social Media Marketing</a>
+                                                        <a href="#" class="block">Email Marketing & AI Automation</a>
+                                                        <a href="#" class="block">Conversion Optimization</a>
+
+                                                    </div>
+
+                                                </div>
+
+                                                <!-- Development -->
+
+                                                <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+
+                                                    <h4 class="mb-4 font-semibold text-[#00A5CF]">
+                                                        Web & App Development
+                                                    </h4>
+
+                                                    <div class="space-y-3 text-sm text-gray-300">
+
+                                                        <a href="#" class="block">Website Design & Development</a>
+                                                        <a href="#" class="block">Web Applications & SaaS</a>
+                                                        <a href="#" class="block">Mobile App Development</a>
+                                                        <a href="#" class="block">UI/UX Design</a>
+                                                        <a href="#" class="block">ERP & AI Integrations</a>
+                                                        <a href="#" class="block">SAP ERP & HCM Services</a>
+
+                                                    </div>
+
+                                                </div>
+
+                                                <!-- Ecommerce -->
+
+                                                <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+
+                                                    <h4 class="mb-4 font-semibold text-[#00A5CF]">
+                                                        E-commerce Solutions
+                                                    </h4>
+
+                                                    <div class="space-y-3 text-sm text-gray-300">
+
+                                                        <a href="#" class="block">E-commerce Website Development</a>
+                                                        <a href="#" class="block">Marketplace Management</a>
+                                                        <a href="#" class="block">Product Listing Optimization</a>
+                                                        <a href="#" class="block">Advertising & Promotions</a>
+                                                        <a href="#" class="block">AI Conversion Tools</a>
+                                                        <a href="#" class="block">Loyalty & Analytics Systems</a>
+
+                                                    </div>
+
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+                                        <a href="#"
+                                            class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5">Clients</a>
+                                        <a href="#"
+                                            class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5">About
+                                            us</a>
+                                        <a href="#"
+                                            class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5">Portfolio</a>
+                                        <a href="#"
+                                            class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5">Ecommerce</a>
+                                    </div>
+                                    <div class="py-6">
+                                        <a href="#contact"
+                                            class="block w-full rounded-full bg-[#004e64] px-5 py-3 text-center text-base font-semibold text-white transition-all duration-300 hover:bg-[#006d88]">
+                                            Contact Us
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </el-dialog-panel>
+                    </div>
+                </dialog>
+            </el-dialog>
+        </div>
+    </header>
+<!-- Header End -->
+    
+    
+    <!-- ========================= -->
+<!-- ABOUT US - PART 1 -->
+<!-- Hero Banner + Our Story + Impact Numbers -->
+<!-- ========================= -->
+
+<section class="relative overflow-hidden">
+
+    <!-- Banner Image -->
+    <div class="relative h-[85vh] min-h-[700px]">
+
+        <img
+            src="assets/images/aboutusmain-image.png"
+            alt="Upsworth Team"
+            class="absolute inset-0 w-full h-full object-cover">
+
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-black/60"></div>
+
+        <!-- Content -->
+        <div class="relative z-10 h-full flex items-center">
+
+            <div class="max-w-[1440px] mx-auto px-6 lg:px-8 w-full">
+
+                <div class="max-w-4xl">
+
+                    <!-- Badge -->
+                    <span class="inline-flex items-center rounded-full border border-white/20 bg-white/10 backdrop-blur-md px-5 py-2 text-sm font-semibold uppercase tracking-[0.2em] text-white">
+
+                        About Upsworth
+
+                    </span>
+
+                    <!-- Heading -->
+                    <h1 class="mt-8 text-white text-[54px] md:text-[72px] lg:text-[96px] font-bold leading-[0.95]">
+
+                        Building Brands.
+                        <br>
+
+                        Driving Growth.
+                        <br>
+
+                        Creating Impact.
+
+                    </h1>
+
+                    <!-- Description -->
+                    <p class="mt-8 max-w-2xl text-white/80 text-xl lg:text-2xl leading-relaxed">
+
+                        Upsworth helps ambitious businesses scale through strategy,
+                        technology, and performance marketing. We combine creativity,
+                        innovation, and execution to transform ideas into measurable growth.
+
+                    </p>
+
+                    <!-- Buttons -->
+                    <div class="mt-12 flex flex-wrap gap-5">
+
+                        <a href="#founders"
+                            class="inline-flex items-center gap-3 rounded-full bg-white px-8 py-4 text-sm font-bold uppercase tracking-[0.2em] text-black transition hover:scale-105">
+
+                            Meet Our Team
+
+                            <svg class="w-5 h-5"
+                                fill="none"
+                                stroke="currentColor"
+                                viewBox="0 0 24 24">
+
+                                <path stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    stroke-width="2"
+                                    d="M7 17L17 7M17 7H9M17 7V15"/>
+
+                            </svg>
+
+                        </a>
+
+                        <a href="#portfolio"
+                            class="inline-flex items-center gap-3 rounded-full border border-white/30 bg-white/10 backdrop-blur-md px-8 py-4 text-sm font-bold uppercase tracking-[0.2em] text-white transition hover:bg-white hover:text-black">
+
+                            View Our Work
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- OUR STORY -->
+<!-- ========================= -->
+
+<section class="bg-white py-20">
+
+    <div class="max-w-[1440px] mx-auto px-6 lg:px-8">
+
+        <div class="grid lg:grid-cols-2 gap-20 items-start">
+
+            <!-- Left -->
+            <div>
+
+                <span class="text-[#00A5CF] uppercase tracking-[0.25em] text-sm font-semibold">
+
+                    Our Story
+
+                </span>
+
+                <h2 class="mt-6 text-[48px] lg:text-[62px] font-bold leading-[0.95] text-black">
+
+                    While others think Big,
+                    <br>
+
+                    we think relevance.
+
+                </h2>
+
+                <p class="mt-10 text-xl leading-[1.9] text-gray-600">
+
+                    Upsworth was founded with a simple belief:
+                    businesses deserve partners who understand growth,
+                    not just execution.
+
+                </p>
+
+                <p class="mt-8 text-lg leading-[2] text-gray-500">
+
+                    What started as a vision to help brands navigate
+                    an increasingly digital world has evolved into a
+                    multidisciplinary growth agency trusted by businesses
+                    across Europe.
+
+                    We unite strategy, technology, design, and marketing
+                    to create solutions that drive meaningful business outcomes.
+
+                </p>
+
+            </div>
+
+            <!-- Right -->
+            <div>
+
+                <div class="bg-[#F7F7F7] rounded-[40px] p-12 lg:p-16">
+
+                    <h3 class="text-[56px] lg:text-[90px] font-bold leading-none text-[#004E64]">
+
+                        340+
+
+                    </h3>
+
+                    <p class="mt-6 text-4xl font-semibold leading-tight text-black">
+
+                        Businesses
+                        <br>
+
+                        Scaled Across
+                        Europe.
+
+                    </p>
+
+                    <p class="mt-10 text-lg leading-[1.9] text-gray-500">
+
+                        From startups and emerging brands to established
+                        enterprises, we build digital ecosystems designed
+                        for sustainable growth.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- team banner section-->
+
+<section class="pb-20 bg-white">
+    <div class="max-w-[1440px] mx-auto px-6 lg:px-8">
+
+        <div class="relative overflow-hidden rounded-[40px]">
+
+            <!-- Banner Image -->
+            <img
+                src="https://upsworth.com/wp-content/uploads/2025/04/working-process.webp"
+                alt="About Upsworth"
+                class="w-full h-[450px] lg:h-[700px] object-cover">
+
+            <!-- Dark Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent"></div>
+
+            <!-- Content -->
+            <div class="absolute inset-0 flex items-end lg:items-center">
+
+                <div class="p-8 lg:p-16 max-w-3xl">
+
+                    <!-- Badge -->
+                    <span class="inline-flex items-center rounded-full border border-white/20 bg-white/10 backdrop-blur-sm px-5 py-2 text-sm font-semibold uppercase tracking-[0.2em] text-white">
+                        About Upsworth
+                    </span>
+
+                    <!-- Heading -->
+                    <h2 class="mt-8 text-4xl md:text-6xl lg:text-7xl font-bold leading-[0.95] text-white">
+                        Turning Ideas
+                        <br>
+                        Into Growth
+                        <br>
+                        Stories.
+                    </h2>
+
+                    <!-- Description -->
+                    <p class="mt-8 max-w-2xl text-lg lg:text-2xl leading-relaxed text-white/80">
+                        We partner with ambitious brands to build meaningful digital experiences,
+                        accelerate growth, and create measurable business impact through strategy,
+                        creativity, and technology.
+                    </p>
+
+                    <!-- Buttons -->
+                    <div class="mt-10 flex flex-wrap gap-4">
+
+                        <a href="#founders"
+                            class="inline-flex items-center gap-3 rounded-full bg-white px-8 py-4 text-sm font-bold uppercase tracking-[0.2em] text-black transition hover:scale-105">
+
+                            Meet Our Team
+
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    stroke-width="2"
+                                    d="M7 17L17 7M17 7H9M17 7V15" />
+                            </svg>
+
+                        </a>
+
+                        <a href="#contact"
+                            class="inline-flex items-center gap-3 rounded-full border border-white/30 bg-white/10 backdrop-blur-sm px-8 py-4 text-sm font-bold uppercase tracking-[0.2em] text-white transition hover:bg-white hover:text-black">
+
+                            Let's Talk
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ========================= -->
+<!-- IMPACT NUMBERS -->
+<!-- ========================= -->
+
+<section class="pb-20 bg-white">
+
+    <div class="max-w-[1440px] mx-auto px-6 lg:px-8">
+
+        <!-- Heading -->
+
+        <div class="max-w-2xl">
+
+            <span class="text-[#00A5CF] uppercase tracking-[0.25em] text-sm font-semibold">
+
+                Our Impact
+
+            </span>
+
+            <h2 class="mt-5 text-[48px] lg:text-[72px] font-bold leading-[0.95] text-black">
+
+                Numbers that
+                speak for
+                themselves.
+
+            </h2>
+
+        </div>
+
+
+        <!-- Grid -->
+
+        <div class="mt-16 grid md:grid-cols-2 xl:grid-cols-4 gap-8">
+
+            <!-- Card -->
+
+            <div class="rounded-[36px] border border-gray-200 bg-white p-10 transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl">
+
+                <div class="text-[64px] font-bold leading-none text-[#004E64]">
+
+                    15+
+
+                </div>
+
+                <h3 class="mt-8 text-3xl font-bold text-black">
+
+                    Years of Experience
+
+                </h3>
+
+                <p class="mt-5 text-gray-500 leading-relaxed">
+
+                    Delivering innovative solutions
+                    that help businesses adapt,
+                    compete, and grow.
+
+                </p>
+
+            </div>
+
+
+            <!-- Card -->
+
+            <div class="rounded-[36px] border border-gray-200 bg-white p-10 transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl">
+
+                <div class="text-[64px] font-bold leading-none text-[#00A5CF]">
+
+                    340+
+
+                </div>
+
+                <h3 class="mt-8 text-3xl font-bold text-black">
+
+                    Businesses Scaled
+
+                </h3>
+
+                <p class="mt-5 text-gray-500 leading-relaxed">
+
+                    Trusted by ambitious brands
+                    looking to accelerate growth
+                    and improve performance.
+
+                </p>
+
+            </div>
+
+
+            <!-- Card -->
+
+            <div class="rounded-[36px] border border-gray-200 bg-white p-10 transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl">
+
+                <div class="text-[64px] font-bold leading-none text-[#07A871]">
+
+                    €100M+
+
+                </div>
+
+                <h3 class="mt-8 text-3xl font-bold text-black">
+
+                    Revenue Influenced
+
+                </h3>
+
+                <p class="mt-5 text-gray-500 leading-relaxed">
+
+                    Supporting businesses with
+                    strategies designed to create
+                    measurable results.
+
+                </p>
+
+            </div>
+
+
+            <!-- Card -->
+
+            <div class="rounded-[36px] border border-gray-200 bg-white p-10 transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl">
+
+                <div class="text-[64px] font-bold leading-none text-black">
+
+                    12+
+
+                </div>
+
+                <h3 class="mt-8 text-3xl font-bold text-black">
+
+                    Markets Served
+
+                </h3>
+
+                <p class="mt-5 text-gray-500 leading-relaxed">
+
+                    Delivering localized expertise
+                    with a global perspective across
+                    diverse industries.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+ <!--5th section services-->
+<section class="pb-20 bg-[#fff] overflow-hidden">
+            <div class="max-w-[1440px] mx-auto px-6">
+
+                <!-- Heading -->
+                <div class="mb-16 px-6">
+
+
+                    <h2 class="mt-6 text-5xl lg:text-5xl font-bold text-slate-900 max-w-2xl leading-tight">
+                        Customer testimonials
+                    </h2>
+                </div>
+
+                <!-- Slider -->
+                <div class="swiper testimonialSwiper px-6">
+                    <div class="swiper-wrapper items-stretch">
+
+                        <!-- Card 1 -->
+                        <div class="swiper-slide h-auto flex">
+                            <div
+                                class="bg-white rounded-[32px] border border-gray-200 p-10 h-full w-full flex flex-col justify-between">
+
+                                <div>
+                                    <div class="text-yellow-400 text-3xl mb-8">
+                                        ★★★★★
+                                    </div>
+
+                                    <p class="text-gray-600 text-lg leading-relaxed mb-12">
+                                        "Upsworth is simply outstanding! From designing stunning,
+                                        conversion-focused websites to implementing seamless
+                                        marketing campaigns, they handle every detail with expertise.
+                                        We've seen our traffic soar and lead quality improve dramatically—
+                                        all without the headache of juggling multiple vendors.
+                                        The team is professional, proactive, and truly invested in our growth.
+                                        Highly recommended!"
+                                    </p>
+                                </div>
+
+                                <div class="flex items-center gap-4">
+                                    <div
+                                        class="w-16 h-16 rounded-full bg-[#18B6E6] flex items-center justify-center text-white font-bold text-2xl">
+                                        A
+                                    </div>
+
+                                    <div>
+                                        <h4 class="font-bold text-2xl text-slate-800">
+                                            Amroziya
+                                        </h4>
+
+                                        <p class="text-gray-500 text-lg">
+                                            Marketing Coordinator
+                                        </p>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="swiper-slide h-auto flex">
+                            <div
+                                class="bg-white rounded-[32px] border border-gray-200 p-10 h-full w-full flex flex-col justify-between">
+
+                                <div>
+                                    <div class="text-yellow-400 text-3xl mb-8">
+                                        ★★★★★
+                                    </div>
+
+                                    <p class="text-gray-600 text-lg leading-relaxed mb-12">
+                                        "When our site traffic spiked overnight, Upsworth's scalable
+                                        infrastructure kept everything running flawlessly.
+                                        No slowdowns, no downtime—just seamless performance.
+                                        Their forward-thinking approach proved strategic and invaluable,
+                                        empowering us to grow without limits.
+                                        Partnering with Upsworth was the best decision we made this year."
+                                    </p>
+                                </div>
+
+                                <div class="flex items-center gap-4">
+                                    <div
+                                        class="w-16 h-16 rounded-full bg-[#0B5D74] flex items-center justify-center text-white font-bold text-2xl">
+                                        P
+                                    </div>
+
+                                    <div>
+                                        <h4 class="font-bold text-2xl text-slate-800">
+                                            Phil Greer
+                                        </h4>
+
+                                        <p class="text-gray-500 text-lg">
+                                            Business Development Manager
+                                        </p>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="swiper-slide h-auto flex">
+                            <div
+                                class="bg-white rounded-[32px] border border-gray-200 p-10 h-full w-full flex flex-col justify-between">
+
+                                <div>
+                                    <div class="text-yellow-400 text-3xl mb-8">
+                                        ★★★★★
+                                    </div>
+
+                                    <p class="text-gray-600 text-lg leading-relaxed mb-12">
+                                        "From strategy to execution, Upsworth became an extension
+                                        of our team. Their data-driven approach improved our
+                                        customer experience, strengthened our digital presence,
+                                        and delivered measurable business growth."
+                                    </p>
+                                </div>
+
+                                <div class="flex items-center gap-4">
+                                    <div
+                                        class="w-16 h-16 rounded-full bg-[#67D977] flex items-center justify-center text-white font-bold text-2xl">
+                                        U
+                                    </div>
+
+                                    <div>
+                                        <h4 class="font-bold text-2xl text-slate-800">
+                                            Upsworth Client
+                                        </h4>
+
+                                        <p class="text-gray-500 text-lg">
+                                            Growth Partner
+                                        </p>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="swiper-slide h-auto flex">
+                            <div
+                                class="bg-white rounded-[32px] border border-gray-200 p-10 h-full w-full flex flex-col justify-between">
+
+                                <div>
+                                    <div class="text-yellow-400 text-3xl mb-8">
+                                        ★★★★★
+                                    </div>
+
+                                    <p class="text-gray-600 text-lg leading-relaxed mb-12">
+                                        "What sets Upsworth apart is their commitment to results.
+                                        Every recommendation was backed by strategy and every
+                                        execution step focused on long-term success.
+                                        We couldn't have asked for a better digital partner."
+                                    </p>
+                                </div>
+
+                                <div class="flex items-center gap-4">
+                                    <div
+                                        class="w-16 h-16 rounded-full bg-black flex items-center justify-center text-white font-bold text-2xl">
+                                        D
+                                    </div>
+
+                                    <div>
+                                        <h4 class="font-bold text-2xl text-slate-800">
+                                            Digital Client
+                                        </h4>
+
+                                        <p class="text-gray-500 text-lg">
+                                            Operations Director
+                                        </p>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!--card 4-->
+                        <div class="swiper-slide h-auto flex">
+                            <div
+                                class="bg-white rounded-[32px] border border-gray-200 p-10 h-full w-full flex flex-col justify-between">
+
+                                <div>
+                                    <div class="text-yellow-400 text-3xl mb-8">
+                                        ★★★★★
+                                    </div>
+
+                                    <p class="text-gray-600 text-lg leading-relaxed mb-12">
+                                        "What sets Upsworth apart is their commitment to results.
+                                        Every recommendation was backed by strategy and every
+                                        execution step focused on long-term success.
+                                        We couldn't have asked for a better digital partner."
+                                    </p>
+                                </div>
+
+                                <div class="flex items-center gap-4">
+                                    <div
+                                        class="w-16 h-16 rounded-full bg-black flex items-center justify-center text-white font-bold text-2xl">
+                                        D
+                                    </div>
+
+                                    <div>
+                                        <h4 class="font-bold text-2xl text-slate-800">
+                                            Digital Client
+                                        </h4>
+
+                                        <p class="text-gray-500 text-lg">
+                                            Operations Director
+                                        </p>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+<!--End 5th section services-->
+
+ <!--9th section -->
+<section class="bg-gradient-to-br from-[#004E64] to-[#00A5CF] py-28 overflow-hidden relative">
+
+
+            <div class="relative max-w-[1440px] mx-auto px-6">
+
+               
+                <div class="text-center">
+
+                    <p class="text-2xl lg:text-8xl font-medium text-white/90">
+                        Start Your<br>
+                        Next Growth Journey
+                    </p>
+
+                    <a href="#"
+                        class="mt-10 inline-flex items-center gap-3 rounded-full bg-white px-10 py-5 text-[#004E64] font-semibold tracking-[0.15em] uppercase shadow-2xl transition duration-300 hover:scale-105">
+
+                        Start the Journey
+
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M7 17L17 7M17 7H9M17 7V15" />
+                        </svg>
+
+                    </a>
+
+                </div>
+
+
+            </div>
+
+        </section>
+        <!-- case studie section -->
+    
+
+     <!-- Footer -->
+    <footer class="bg-white-950 text-black mt-20 ">
+
+        <!-- Top Footer -->
+        <div class="mx-auto max-w-[1440px] px-6 pb-10">
+
+            <div class="grid gap-12 lg:grid-cols-4">
+
+                <!-- Company -->
+                <div>
+                    <a href="/" >
+                    <img src="assets/images/Upsworthlogo.webp" alt="Upsworth" class="h-12">
+                    </a>
+                    <div class="mt-6 flex items-center gap-2">
+                        <span class="text-amber-400"> <img src="https://upsworth.de/img/svgviewer-png-output-7.png"
+                                width="30" height="30"> </span>
+                        <span class="text-amber-400">★★★★★</span>
+                        <span class="text-sm text-black-400">
+                            4.8 Google Rating
+                        </span>
+                    </div>
+
+                    <h3 class="mt-5 text-2xl font-bold">
+                        Build. Launch. Upscale.
+                    </h3>
+
+                    <p class="mt-4 text-white-400 ">
+                        Helping businesses scale through strategic design,
+                        development, marketing, and e-commerce solutions.
+                    </p>
+                    <div class="clutch-widget pt-8  " data-url="https://widget.clutch.co" data-widget-type="14"
+                        data-height="50" data-nofollow="false" data-expandifr="true" data-clutchcompany-id="2609750">
+                        <iframe id="iframe-0.41481578287065957" width="100%"
+                            src="https://widget.clutch.co/widgets/get/14?ref_domain=upsworth.de&amp;uid=2609750&amp;rel_nofollow=false&amp;ref_path=/"
+                            height="50px" scrolling="no"
+                            style="border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; overflow: hidden; display: block;"
+                            title="Upsworth Clutch Review Widget 14"></iframe>
+                    </div>
+
+
+                </div>
+
+                <!-- Services -->
+                <div>
+
+                    <h3 class="mb-6 text-lg font-semibold">
+                        Services
+                    </h3>
+
+                    <ul class="space-y-3 text-white-400">
+
+                        <li><a href="#" class=" hover:text-[#004e64]">Sales & Marketing</a></li>
+
+                        <li><a href="#" class=" hover:text-[#004e64]">Web & App Development</a></li>
+
+                        <li><a href="#" class=" hover:text-[#004e64]">E-commerce Solutions</a></li>
+
+                        <li><a href="#" class=" hover:text-[#004e64]">SEO & Content Marketing</a></li>
+
+                        <li><a href="#" class=" hover:text-[#004e64]">Marketplace Management</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+
+                    <h3 class="mb-6 text-lg font-semibold">
+                        Quick Links
+                    </h3>
+
+                    <ul class="space-y-3 text-white-400">
+
+                        <li><a href="#" class="hover:text-[#004e64]">About Us</a></li>
+
+                        <li><a href="#" class="hover:text-[#004e64]">Portfolio</a></li>
+
+                        <li><a href="#" class="hover:text-[#004e64]">Clients</a></li>
+
+                        <li><a href="#" class="hover:text-[#004e64]">Contact</a></li>
+
+                        <li><a href="#" class="hover:text-[#004e64]">Privacy Policy</a></li>
+
+                        <li><a href="#" class="hover:text-[#004e64]">Terms of Service</a></li>
+
+                        <li><a href="#" class="hover:text-[#004e64]">Sitemap</a></li>
+
+
+                    </ul>
+
+                </div>
+
+                <!-- Security -->
+                <div>
+
+                    <h3 class="mb-6 text-lg font-semibold">
+                        Trust & Compliance
+                    </h3>
+
+                    <ul class="space-y-4">
+
+                        <li class="flex items-center gap-3">
+                            ✓ GDPR Compliant
+                        </li>
+
+                        <li class="flex items-center gap-3">
+                            ✓ EU Data Standards
+                        </li>
+
+                        <li class="flex items-center gap-3">
+                            ✓ Secure Infrastructure
+                        </li>
+
+                    </ul>
+
+                    <div class="mt-8 flex gap-4">
+
+                        <a href="https://www.facebook.com/Upsworth.official/"
+                            class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10">
+                            <img src="https://upsworth.de/img/social/facebook.svg" width="40" height="40">
+                        </a>
+
+                        <a href="https://www.linkedin.com/company/upsworth/"
+                            class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10">
+                            <img src="https://upsworth.de/img/social/linkedin.svg" width="40" height="40">
+                        </a>
+
+                        <a href="https://www.instagram.com/upsworth_official/"
+                            class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10">
+                            <img src="https://upsworth.de/img/social/instagram.svg" width="40" height="40">
+                        </a>
+
+                        <a href="https://x.com/Upsworth_com"
+                            class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10">
+                            <img src="https://upsworth.de/img/social/twitter.svg" width="40" height="40">
+                        </a>
+
+                        <a href="https://www.youtube.com/@Upsworth"
+                            class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10">
+                            <img src="https://upsworth.de/img/social/youtube.svg" width="40" height="40">
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+        <hr class="border-gray/10">
+
+        <!-- Partner Logos -->
+        <div class="border-y border-white/10">
+
+            <div class="mx-auto max-w-[1440px] px-6 py-8">
+
+                <div class="grid grid-cols-2 gap-24 md:grid-cols-3 lg:grid-cols-6 flex flex-wrap items-center">
+
+                    <img src="https://upsworth.de/img/footer-logo/Logo_%20(6).png">
+                    <img src="https://upsworth.de/img/footer-logo/Logo_%20(2).png">
+                    <img src="https://upsworth.de/img/footer-logo/Logo_%20(3).png">
+                    <img src="https://upsworth.de/img/footer-logo/Logo_(1.1).png">
+                    <img src="https://upsworth.de/img/footer-logo/Logo_(4).png">
+                    <img src="https://upsworth.de/img/footer-logo/Logo_%20(5).png">
+
+                </div>
+
+            </div>
+
+        </div>
+        <hr class="border-gray/10">
+
+        <!-- About Content -->
+        <div class="mx-auto max-w-[1440px] px-6 py-12">
+
+            <button onclick="toggleFooterContent()" class="flex w-full items-center justify-between text-left">
+                <span class="text-xl font-medium text-gray-900">
+                    We are a full-service digital agency that has helped over 340 companies grow by
+                </span>
+
+                <span id="footerIcon" class="text-4xl font-light transition-transform duration-300">
+                    +
+                </span>
+            </button>
+
+            <div id="footerContent" class="hidden pt-8 text-lg leading-8 text-gray-600">
+                <p class="mb-2">
+                    <span class="">transforming visions into revenue through strategic design, high-performing
+                        marketing, and scalable technology solutions. </span> <br><br>
+
+                    <span>With a comprehensive portfolio of services encompassing UI/UX design, web and app development,
+                        e-commerce solutions, brand strategy, and performance marketing, we create digital ecosystems
+                        that meet the highest industry standards and deliver measurable results on time.</span>
+
+                    <br><br>
+
+                    <span>Focusing on data-driven strategies and user-centric design, our solutions optimize
+                        conversions, engagement, and business growth across every touchpoint.</span>
+
+                    <br><br>
+
+                    <span>By emphasizing both innovation and execution, we develop digital experiences that work
+                        seamlessly, scale effortlessly, and create lasting impact.</span>
+
+                    <br><br>
+
+                    <span>Great digital transformation isn't just about aesthetics—it's about strategy, performance, and
+                        foresight. As a growth-oriented agency, we combine behavioral insights, cutting-edge technology,
+                        and marketing intelligence to create solutions that are both intuitive and powerful.</span>
+
+                    <br><br>
+
+                    <span>As a trusted partner for startups and established companies alike, we are redefining how
+                        businesses interact with their audiences and dominate their markets. Some say we are among the
+                        best digital agencies because our work delivers genuine engagement, sustainable growth, and
+                        transformative business results.</span>
+                </p>
+
+            </div>
+
+
+
+        </div>
+
+    </footer>
+    <!--footer-end-->
+
+
+</body>
+<!--Swiper slider -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+    //testimonialSwiper
+
+    new Swiper(".testimonialSwiper", {
+        loop: true,
+        speed: 800,
+
+        slidesPerGroup: 1,
+
+        autoplay: {
+            delay: 4000,
+            disableOnInteraction: false,
+            pauseOnMouseEnter: true,
+        },
+
+        grabCursor: true,
+
+        breakpoints: {
+            0: {
+                slidesPerView: 1,
+                spaceBetween: 20,
+            },
+
+            768: {
+                slidesPerView: 2,
+                spaceBetween: 24,
+            },
+
+            1024: {
+                slidesPerView: 3,
+                spaceBetween: 30,
+            }
+        }
+    });
+</script>
+</html>
